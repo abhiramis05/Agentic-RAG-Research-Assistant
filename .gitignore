@@ -1,0 +1,38 @@
+<<<<<<< HEAD
+# API keys and secrets
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db 
+data/company.db
+=======
+# Secrets — NEVER upload to GitHub!
+.env
+.streamlit/secrets.toml
+
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local generated data (auto-created by app.py on startup)
+data/
+>>>>>>> ccf0788 (Initial commit: Agentic RAG Research Assistant (black & rose theme))
